@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8">
+    <!-- Makes page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UG Header</title>
+    <!-- Main stylesheet for this project -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome icons - used for hamburger menu and search icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Header section with responsive navigation -->
+<header class="header">
+    <div class="headerContainer">
+        <!-- Mobile menu toggle (hidden checkbox + label) -->
+        <!-- Checkbox state controls whether nav is visible or hidden -->
+        <input type="checkbox" id="menuToggle" class="menuCheckbox">
+        <!-- Label acts as clickable hamburger button -->
+        <label for="menuToggle" class="menuButton" aria-label="Toggle menu">
+            <!-- Hamburger icon (3 horizontal lines) from Font Awesome -->
+            <i class="fa fa-bars"></i>
+        </label>
+
+        <!-- Main navigation links for desktop (hidden on mobile until menu is opened) -->
+        <nav class="navLinks" id="navLinks">
+            <a href="#">Student</a>
+            <a href="#">Alumni</a>
+            <a href="#">Faculty & Staff</a>
+            <a href="#">MIS Web</a>
+        </nav>
+
+        <!-- Right section: donation button and search (hidden on mobile) -->
+        <div class="headerRight">
+            <!-- Donate button -->
+            <a href="#" class="donateBtn">GIVE TO UG</a>
+
+            <!-- Search bar section -->
+            <div class="searchBox">
+                <!-- Search input field -->
+                <input type="text" placeholder="Search" aria-label="Search input">
+                <!-- Search button with magnifying glass icon -->
+                <button aria-label="Search" title="Search">
+                    <!-- Magnifying glass icon from Font Awesome -->
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+</body>
+</html>
